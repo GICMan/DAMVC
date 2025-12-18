@@ -1,0 +1,7 @@
+[project]
+name = "damvc"
+version = "0.1.0"
+description = "Digital Avatar from Multi-View Capture"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
